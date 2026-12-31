@@ -1,0 +1,31 @@
+{
+  "skills": [
+    {"id":"html","name":"HTML5","group":"Frontend","status":"Applied","description":"Semantic structure and accessible page layouts.","tags":["html","web"]},
+    {"id":"css","name":"CSS3","group":"Frontend","status":"Applied","description":"Responsive layouts, animation and interface styling.","tags":["css","web","ui"]},
+    {"id":"javascript","name":"JavaScript","group":"Frontend","status":"Building","description":"Interactive components, filtering and browser-side logic.","tags":["javascript","web","ui"]},
+    {"id":"python","name":"Python","group":"Backend","status":"Hands-on","description":"Backend experiments, APIs and automation foundations.","tags":["python","backend","automation"]},
+    {"id":"sql","name":"SQL","group":"Data","status":"Learning","description":"Relational data, queries and schema design.","tags":["sql","database","data"]},
+    {"id":"json","name":"JSON","group":"Data","status":"Applied","description":"Structured data and configuration exchange.","tags":["json","data"]},
+    {"id":"c","name":"C","group":"Systems","status":"Learning","description":"Foundations of procedural and low-level programming.","tags":["c","systems"]},
+    {"id":"cpp","name":"C++","group":"Systems","status":"Learning","description":"Object-oriented and systems programming foundations.","tags":["cpp","systems"]},
+    {"id":"cti","name":"Cyber Threat Intelligence","group":"Security","status":"Exploring","description":"Threat research, indicators and attacker behaviour analysis.","tags":["cti","security","research"]},
+    {"id":"flutter","name":"Flutter","group":"Frontend","status":"Exploring","description":"Cross-platform application development.","tags":["flutter","mobile"]},
+    {"id":"supabase","name":"Supabase","group":"Backend","status":"Building","description":"Database-backed application workflows and storage.","tags":["supabase","database","backend"]},
+    {"id":"electronics","name":"Electronics","group":"Hardware","status":"Experiments","description":"Hands-on hardware concepts and prototyping.","tags":["electronics","hardware"]}
+  ],
+  "projects": [
+    {"id":"portfolio","name":"Yash Portfolio / Motion Lab","type":"Interactive demo","status":"Live demo","description":"This portfolio is the demo: 3D scroll movement, interactive filtering, search, motion controls and responsive layouts are built into the page.","tags":["html","css","javascript","ui","json"],"link":"#hero","linkLabel":"View this demo","featured":true},
+    {"id":"rs-photo","name":"RS Photography","type":"Website","status":"Live project","description":"A photography website concept with a visual gallery and client booking journey.","tags":["html","css","javascript","web","ui"],"link":"https://yash280410.github.io/RS-photography/","linkLabel":"Open website","featured":true},
+    {"id":"studyos","name":"STUDYOS Commerce","type":"Offline-first application","status":"In development","description":"A local-first study application with a Python backend, subject library, progress tracking and learning tools.","tags":["python","sql","json","javascript","backend"],"link":"#contact","linkLabel":"Discuss the build","featured":true},
+    {"id":"vy-studio","name":"VY Studio","type":"Web systems","status":"In development","description":"A web-building workflow exploring polished websites, client intake, booking flows and connected data services.","tags":["html","css","javascript","python","sql","supabase"],"link":"#contact","linkLabel":"Discuss the build","featured":false},
+    {"id":"cti-lab","name":"CTI Research Notes","type":"Security learning lab","status":"Learning lab","description":"A responsible research space for studying threat intelligence concepts, indicators and defensive analysis.","tags":["cti","security","python","json"],"link":"#contact","linkLabel":"Ask about the lab","featured":false},
+    {"id":"hardware","name":"Electronics Experiments","type":"Hardware exploration","status":"Experimenting","description":"Small electronics concepts and prototype ideas, documented as learning experiments rather than finished products.","tags":["electronics","hardware","c","cpp"],"link":"#contact","linkLabel":"Discuss an idea","featured":false}
+  ],
+  "snippets": [
+    {"id":"python","label":"Python","caption":"Python · simple function","code":"def project_status(name: str, status: str) -> dict:\n    return {\n        \"project\": name,\n        \"status\": status,\n    }\n\nprint(project_status(\"Portfolio\", \"Building\"))"},
+    {"id":"sql","label":"SQL","caption":"SQL · basic project query","code":"SELECT name, status\nFROM projects\nWHERE status <> 'Archived'\nORDER BY name;"},
+    {"id":"c","label":"C","caption":"C · small console example","code":"#include <stdio.h>\n\nint main(void) {\n    puts(\"Build with purpose.\");\n    return 0;\n}"},
+    {"id":"cpp","label":"C++","caption":"C++ · small console example","code":"#include <iostream>\n#include <string>\n\nint main() {\n    const std::string focus = \"Learning by building\";\n    std::cout << focus << '\\n';\n    return 0;\n}"},
+    {"id":"json","label":"JSON","caption":"JSON · structured project data","code":"{\n  \"name\": \"Yash Portfolio\",\n  \"type\": \"interactive demo\",\n  \"status\": \"live\",\n  \"stack\": [\"HTML\", \"CSS\", \"JavaScript\"]\n}"}
+  ]
+}
